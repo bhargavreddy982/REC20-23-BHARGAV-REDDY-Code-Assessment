@@ -1,0 +1,6 @@
+pypdf
+google-generativeai
+scikit-learn
+numpy
+pandas
+faiss-cpu
